@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sizzling Cafe | Mastery in Every Cup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <nav class="navbar">
+                <a href="index.html" class="nav-logo">Sizzling Cafe</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="subscription.html">Subscription</a>
+                    <a href="wholesale.html">Wholesale</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="cart-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                            <path d="M3 6h18" />
+                            <path d="M16 10a4 4 0 0 1-8 0" />
+                        </svg></button>
+                    <button class="profile-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg></button>
+                    <button class="cta-btn primary">Get Started</button>
+                </div>
+            </nav>
+
+            <main>
+                <!-- Hero Section -->
+                <section class="hero">
+                    <video autoplay muted loop playsinline class="hero-video">
+                        <source src="Elegant_Coffee_Pouring_Animation.mp4" type="video/mp4">
+                    </video>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="badge">EST. 2024</span>
+                        <h1>Mastery in Every Cup</h1>
+                        <p>Experience the journey from misty mountains to your morning ritual. We believe in
+                            transparency, quality, and the art of brewing.</p>
+                        <div class="scroll-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="coffee-cup-container">
+                    <img id="scrolling-cup"
+                        src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG"
+                        alt="Coffee Cup" onerror="this.style.display='none'">
+                </div>
+
+                <!-- Section 01: Ethical Sourcing -->
+                <section id="origin" class="info-section alternate">
+                    <div class="container">
+                        <div class="info-grid">
+                            <div class="info-text">
+                                <span class="section-num">01.</span>
+                                <span class="tagline">THE FOUNDATION</span>
+                                <h2>Ethical Sourcing</h2>
+                                <p>We partner directly with high-altitude farms to select only the finest cherries. Our
+                                    ethical sourcing ensures sustainability and fair wages for every grower, preserving
+                                    the land for generations.</p>
+                                <div class="stats">
+                                    <div class="stat-card">
+                                        <span class="label">ELEVATION</span>
+                                        <span class="value">1,800m+</span>
+                                    </div>
+                                    <div class="stat-card">
+                                        <span class="label">ORIGIN</span>
+                                        <span class="value">Ethiopia, Yirgacheffe</span>
+                                    </div>
+                                </div>
+                                <a href="wholesale.html" class="explore-link">Explore Origin →</a>
+                            </div>
+                            <div class="info-media">
+                                <div class="media-card glass">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Roasted_coffee_beans.jpg"
+                                        alt="Map" style="width:100%; height:100%; object-fit:cover;"
+                                        onerror="this.parentElement.classList.add('broken')">
+                                    <div class="media-caption">
+                                        <h4>High Altitude</h4>
+                                        <p>Slow-growth, dense beans</p>
+                                        <button class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24"
+                                                fill="currentColor">
+                                                <path d="m7 4 12 8-12 8V4z" />
+                                            </svg></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 02: Artisan Roast -->
+                <section id="roast" class="info-section">
+                    <div class="container">
+                        <div class="info-grid reverse">
+                            <div class="info-text">
+                                <span class="section-num">02.</span>
+                                <span class="tagline">THE TRANSFORMATION</span>
+                                <h2>Artisan Roast</h2>
+                                <p>Small-batch roasting unlocks distinct flavor profiles. We carefully monitor
+                                    temperature curves to bring out the chocolatey depths or fruity highlights within
+                                    each bean.</p>
+                                <div class="stats">
+                                    <div class="stat-card">
+                                        <span class="label">DRUM ROAST</span>
+                                        <span class="value">Pure heat distribution</span>
+                                    </div>
+                                    <div class="stat-card">
+                                        <span class="label">FRESHNESS</span>
+                                        <span class="value">Roasted weekly</span>
+                                    </div>
+                                </div>
+                                <a href="shop.html" class="explore-link">Our Inventory →</a>
+                            </div>
+                            <div class="info-media">
+                                <div class="media-card glass">
+                                    <img src="02.png" alt="Roast" style="width:100%; height:100%; object-fit:cover;"
+                                        onerror="this.parentElement.classList.add('broken')">
+                                    <span class="abs-badge">SMALL BATCH</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 03: Precision Brew -->
+                <section id="brew" class="info-section alternate">
+                    <div class="container">
+                        <div class="info-grid">
+                            <div class="info-text">
+                                <span class="section-num">03.</span>
+                                <span class="tagline">THE RITUAL</span>
+                                <h2>Precision Brew</h2>
+                                <p>Whether it's a V60 pour-over or rich espresso, we provide the tools and techniques
+                                    for the perfect cup. Precision is key to extracting the full potential of our roast.
+                                </p>
+                                <div class="perks">
+                                    <div class="perk">
+                                        <div class="perk-icon water"></div>
+                                        <div>
+                                            <h4>Water Quality</h4>
+                                            <p>Filtered at 94°C</p>
+                                        </div>
+                                    </div>
+                                    <div class="perk">
+                                        <div class="perk-icon ratio"></div>
+                                        <div>
+                                            <h4>Golden Ratio</h4>
+                                            <p>1:16 Coffee to Water</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="cta-btn primary">View Brew Guides</button>
+                            </div>
+                            <div class="info-media">
+                                <div class="media-card glass">
+                                    <img src="03.png" alt="Brew" style="width:100%; height:100%; object-fit:cover;"
+                                        onerror="this.parentElement.classList.add('broken')">
+                                    <div class="pour-over-info">
+                                        <span>POUR OVER</span>
+                                        <span>4:00 Brew Time</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CTA Section -->
+                <section class="final-cta">
+                    <h2>Taste the Difference</h2>
+                    <p>Start your journey with our curated subscription box. Freshly roasted beans delivered to your
+                        door.</p>
+                    <div class="cta-group">
+                        <button class="cta-btn primary" onclick="location.href='shop.html'">Shop Coffee</button>
+                        <button class="cta-btn outline" onclick="location.href='learn.html'">Take Quiz</button>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div class="footer-bottom">
+                    <div class="footer-logo">Sizzling Cafe</div>
+                    <div class="footer-links">
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Contact</a>
+                    </div>
+                    <p>© 2024 Sizzling Cafe. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
